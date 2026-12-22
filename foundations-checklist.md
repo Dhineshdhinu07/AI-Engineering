@@ -4,11 +4,11 @@ Use this checklist to track your AI engineering foundations. Check off items as 
 
 ## A. Environment and tools
 
-- [ ] Install Python 3.12+ and check the version in a terminal
-- [ ] Use a terminal: `cd`, `ls`, `mkdir`, `pwd`, `cat`, `rm`
-- [ ] Install VS Code with the Python extension
-- [ ] Run a `.py` file with `python file.py`
-- [ ] Use a REPL and a Jupyter notebook
+- [x] Install Python 3.12+ and check the version in a terminal
+- [x] Use a terminal: `cd`, `ls`, `mkdir`, `pwd`, `cat`, `rm`
+- [x] Install VS Code with the Python extension
+- [x] Run a `.py` file with `python file.py`
+- [x] Use a REPL and a Jupyter notebook
 - [ ] Create a virtual environment (`venv`) and know why you need one
 - [ ] Install packages with `pip`, then try `uv`
 - [ ] Write a `requirements.txt` (or `pyproject.toml`)
